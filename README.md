@@ -19,7 +19,7 @@
 
 ---
 
-## 👾 `whoami`
+## <img src="https://api.iconify.design/tabler/terminal-2.svg?color=%2300f7ff&height=28" height="28" align="center" alt="" /> &nbsp;`whoami`
 
 ```csharp
 public class Satyam : GameDeveloper
@@ -36,43 +36,43 @@ I make 2D and 3D games on my own, from gameplay programming and physics to netwo
 
 ---
 
-## 🚀 Featured Projects
+## <img src="https://api.iconify.design/tabler/rocket.svg?color=%2300f7ff&height=28" height="28" align="center" alt="" /> &nbsp;Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎤 Text to Build &nbsp;🏆</h3>
+      <h3><img src="https://api.iconify.design/tabler/microphone.svg?color=%2300f7ff&height=24" height="24" align="center" alt="" /> Text to Build &nbsp;<img src="https://api.iconify.design/tabler/trophy.svg?color=%23ffd700&height=22" height="22" align="center" alt="" /></h3>
       <p><b>Speak or type it, and it appears in the world.</b> Natural-language and voice commands generate and place in-game objects using AI.</p>
-      <p><b>🥇 1st Place, 9Hacks 2026</b></p>
+      <p><img src="https://api.iconify.design/tabler/medal-2.svg?color=%23ffd700&height=18" height="18" align="center" alt="" /> <b>1st Place, 9Hacks 2026</b></p>
       <p><code>Unity</code> <code>C#</code> <code>Groq API</code> <code>Speech Recognition</code></p>
-      <a href="https://github.com/satyamkr3103/speak_to_build">➡️ View repo</a>
+      <a href="https://github.com/satyamkr3103/speak_to_build">View repo &rarr;</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🏃 Run or Die</h3>
+      <h3><img src="https://api.iconify.design/tabler/run.svg?color=%2300f7ff&height=24" height="24" align="center" alt="" /> Run or Die</h3>
       <p><b>1v1 multiplayer chaos.</b> Runner vs Saboteur, a rubber-arm grapple built on Two Bone IK, CCTV switching, energy-based traps, shields, water rescue, and leaderboards.</p>
       <p><code>Unity 6</code> <code>Netcode</code> <code>Relay</code> <code>Two Bone IK</code></p>
-      <a href="https://github.com/satyamkr3103/Backup-RunorDie">➡️ View repo</a>
+      <a href="https://github.com/satyamkr3103/Backup-RunorDie">View repo &rarr;</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔣 ASCII Action Game</h3>
+      <h3><img src="https://api.iconify.design/tabler/binary.svg?color=%2300f7ff&height=24" height="24" align="center" alt="" /> ASCII Action Game</h3>
       <p><b>A roguelike made of letters.</b> Procedural ASCII rendering with SDF fonts and generated meshes, destructible enemy body parts, bosses, and enemy decisions driven by Gemini (with Ollama and scripted fallbacks). CRT and glitch effects included.</p>
       <p><code>Unity 6</code> <code>TextMeshPro</code> <code>Gemini</code> <code>Ollama</code></p>
-      <a href="https://github.com/satyamkr3103/wth">➡️ View repo</a>
+      <a href="https://github.com/satyamkr3103/wth">View repo &rarr;</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🌌 Shattered Universe</h3>
+      <h3><img src="https://api.iconify.design/tabler/planet.svg?color=%2300f7ff&height=24" height="24" align="center" alt="" /> Shattered Universe</h3>
       <p><b>2D platformer fundamentals, done properly.</b> Gravity-based mechanics, enemy AI, collectibles, and level progression.</p>
       <p><code>Unity</code> <code>C#</code></p>
-      <!-- Add your repo link here: <a href="https://github.com/satyamkr3103/REPO_NAME">➡️ View repo</a> -->
+      <!-- Add your repo link here: <a href="https://github.com/satyamkr3103/REPO_NAME">View repo &rarr;</a> -->
     </td>
   </tr>
 </table>
 
 ---
 
-## 🛠️ Arsenal
+## <img src="https://api.iconify.design/tabler/tools.svg?color=%2300f7ff&height=28" height="28" align="center" alt="" /> &nbsp;Arsenal
 
 <div align="center">
 
@@ -92,7 +92,7 @@ I make 2D and 3D games on my own, from gameplay programming and physics to netwo
 
 </div>
 
-| ⚔️ Domain | 🧰 What I use |
+| <img src="https://api.iconify.design/tabler/swords.svg?color=%2300f7ff&height=18" height="18" align="center" alt="" /> Domain | <img src="https://api.iconify.design/tabler/tools.svg?color=%2300f7ff&height=18" height="18" align="center" alt="" /> What I use |
 |---|---|
 | **Gameplay** | Rigidbody physics, character controllers, enemy AI, mechanics design |
 | **Multiplayer** | Netcode for GameObjects, Unity Relay, Authentication, synchronized match state |
@@ -102,18 +102,18 @@ I make 2D and 3D games on my own, from gameplay programming and physics to netwo
 
 ---
 
-## 🏆 Trophy Room
+## <img src="https://api.iconify.design/tabler/trophy.svg?color=%23ffd700&height=28" height="28" align="center" alt="" /> &nbsp;Trophy Room
 
 | | Achievement |
 |---|---|
-| 🥇 | **1st Place, 9Hacks 2026**: *Text to Build*, an AI-integrated game |
-| 🥇 | **1st Place, ImmersiveX Ideathon**: image-to-3D model solution for AR/VR |
-| 🏅 | **Sudo Hacktober**: ranked among the 10 winners |
-| 🎓 | **Associate, Next Tech Lab**: member of Pausch Lab (Game Development & XR) |
+| <img src="https://api.iconify.design/tabler/medal-2.svg?color=%23ffd700&height=22" height="22" alt="" /> | **1st Place, 9Hacks 2026**: *Text to Build*, an AI-integrated game |
+| <img src="https://api.iconify.design/tabler/medal-2.svg?color=%23ffd700&height=22" height="22" alt="" /> | **1st Place, ImmersiveX Ideathon**: image-to-3D model solution for AR/VR |
+| <img src="https://api.iconify.design/tabler/award.svg?color=%23c0c0c0&height=22" height="22" alt="" /> | **Sudo Hacktober**: ranked among the 10 winners |
+| <img src="https://api.iconify.design/tabler/school.svg?color=%2300f7ff&height=22" height="22" alt="" /> | **Associate, Next Tech Lab**: member of Pausch Lab (Game Development & XR) |
 
 ---
 
-## 📊 Stats
+## <img src="https://api.iconify.design/tabler/chart-bar.svg?color=%2300f7ff&height=28" height="28" align="center" alt="" /> &nbsp;Stats
 
 <div align="center">
 
@@ -122,23 +122,25 @@ I make 2D and 3D games on my own, from gameplay programming and physics to netwo
 
 <img src="https://streak-stats.demolab.com/?user=satyamkr3103&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak stats" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=satyamkr3103&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="Trophies" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=satyamkr3103&theme=react-dark&hide_border=true&bg_color=0d1117&color=00f7ff&line=7c4dff&point=ffffff" alt="Contribution graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satyamkr3103/satyamkr3103/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/satyamkr3103/satyamkr3103/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/satyamkr3103/satyamkr3103/output/github-snake.svg" />
+</picture>
 
 </div>
 
 ---
 
-## 📫 Let's build something
+## <img src="https://api.iconify.design/tabler/mail-forward.svg?color=%2300f7ff&height=28" height="28" align="center" alt="" /> &nbsp;Let's build something
 
 I'm open to **game dev internships, collaborations, and game jams**. If you've got a weird idea for a game, I'm the right person to message.
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-00F7FF?style=for-the-badge)](https://shadowop.tech/)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/satyam-kr31/)
-[![Email](https://img.shields.io/badge/✉️_Email_Me-EA4335?style=for-the-badge)](mailto:satyamkr3103@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00F7FF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://shadowop.tech/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/satyam-kr31/)
+[![Email](https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:satyamkr3103@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="footer" />
 
