@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://github.com/satyamkr3103">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=760&lines=I+build+games+you+can+talk+to+%F0%9F%8E%A4;Multiplayer+%7C+Physics+%7C+Procedural+Rendering;Enemies+that+think+with+LLMs+%F0%9F%A7%A0;ASCII+worlds+rendered+as+meshes+%F0%9F%92%BB;1st+Place+%40+9Hacks+2026+%F0%9F%8F%86" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=760&lines=I+build+games+you+can+talk+to;Multiplayer+%7C+Physics+%7C+Procedural+Rendering;Enemies+that+think+with+LLMs;ASCII+worlds+rendered+as+meshes;1st+Place+%40+9Hacks+2026" alt="Typing intro" />
 </a>
 
 <br/>
